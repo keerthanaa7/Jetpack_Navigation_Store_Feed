@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/store_feed_fragment">
+
+    <fragment
+        android:id="@+id/store_feed_fragment"
+        android:name="com.tps.challenge.features.storefeed.StoreFeedFragment"
+        android:label="store_feed"
+        tools:layout="@layout/fragment_store_feed">
+        <action
+            android:id="@+id/from_store_feed_to_store_detail"
+            app:destination="@id/store_detail_fragment"></action>
+    </fragment>
+    <fragment
+        android:id="@+id/store_detail_fragment"
+        android:name="com.tps.challenge.features.storefeed.StoreDetailFragment"
+        android:label="store_detail"
+        tools:layout="@layout/fragment_store_detail">
+        <argument
+            android:name="store_name"
+            app:argType="string" />
+
+    </fragment>
+
+</navigation>
